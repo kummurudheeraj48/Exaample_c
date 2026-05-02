@@ -1,0 +1,7 @@
+version: "3.8"
+
+services:
+  myprog:
+    build: .
+    container_name: myprog-container
+    command: ./myprog
